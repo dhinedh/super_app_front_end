@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "name": "Cardiology",
+    "image": "https://via.placeholder.com/100",
+    "description": "Heart and cardiovascular system"
+  },
+  {
+    "id": "2",
+    "name": "Dermatology",
+    "image": "https://via.placeholder.com/100",
+    "description": "Skin, hair, and nails"
+  },
+  {
+    "id": "3",
+    "name": "Neurology",
+    "image": "https://via.placeholder.com/100",
+    "description": "Brain and nervous system"
+  },
+  {
+    "id": "4",
+    "name": "Orthopedics",
+    "image": "https://via.placeholder.com/100",
+    "description": "Bones, joints, and muscles"
+  },
+  {
+    "id": "5",
+    "name": "Pediatrics",
+    "image": "https://via.placeholder.com/100",
+    "description": "Children's health"
+  },
+  {
+    "id": "6",
+    "name": "Psychiatry",
+    "image": "https://via.placeholder.com/100",
+    "description": "Mental health"
+  }
+]

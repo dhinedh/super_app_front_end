@@ -1,0 +1,219 @@
+Folder PATH listing for volume New Volume
+Volume serial number is 06BA-D58D
+D:.
+¦   project-structure1.txt
+¦   
++---components
+¦   +---AllCategory
+¦   ¦   ¦   AllCategoryScreen.tsx
+¦   ¦   ¦   AllCategoryStyle.ts
+¦   ¦   ¦   
+¦   ¦   +---components
+¦   ¦           CategoryGallery.tsx
+¦   ¦           
+¦   +---Auth
+¦   ¦       AppleSignin.tsx
+¦   ¦       FacebookSignin.tsx
+¦   ¦       GoogleSignIn.tsx
+¦   ¦       
+¦   +---CategoryFilter
+¦   ¦       CategoryFilterScreen.tsx
+¦   ¦       CategoryFilterStyles.ts
+¦   ¦       
+¦   +---Chatbot
+¦   ¦       ChatbotAHIScreen.tsx
+¦   ¦       
+¦   +---common
+¦   ¦   ¦   CustomCheckBox.tsx
+¦   ¦   ¦   CustomSearchBar.tsx
+¦   ¦   ¦   LargeDropdown.tsx
+¦   ¦   ¦   RadioButton.tsx
+¦   ¦   ¦   Slideshow.tsx
+¦   ¦   ¦   
+¦   ¦   +---Accordion
+¦   ¦   ¦       Accordion.tsx
+¦   ¦   ¦       AccordionItem.tsx
+¦   ¦   ¦       AccordionStyles.ts
+¦   ¦   ¦       
+¦   ¦   +---Buttons
+¦   ¦           ButtonStyles.ts
+¦   ¦           PrimaryButton.tsx
+¦   ¦           SecondaryButton.tsx
+¦   ¦           
+¦   +---Consulting
+¦   ¦   +---Booking
+¦   ¦   ¦       BookingScreen.tsx
+¦   ¦   ¦       
+¦   ¦   +---chat
+¦   ¦   ¦       ChatScreen.tsx
+¦   ¦   ¦       
+¦   ¦   +---Home
+¦   ¦   ¦       ConsultingHomeScreen.tsx
+¦   ¦   ¦       DictionaryHomeScreen.tsx
+¦   ¦   ¦       
+¦   ¦   +---Profile
+¦   ¦           ProfileScreen.tsx
+¦   ¦           
+¦   +---HomeScreen
+¦   ¦   ¦   HomeScreen.tsx
+¦   ¦   ¦   HomeScreenStyles.ts
+¦   ¦   ¦   
+¦   ¦   +---Sections
+¦   ¦           CategoryRow.tsx
+¦   ¦           IconButtons.tsx
+¦   ¦           IconButtonsRow.tsx
+¦   ¦           SuggestionRow.tsx
+¦   ¦           
+¦   +---Location
+¦   ¦       LocationScreen.tsx
+¦   ¦       
+¦   +---Orders
+¦   ¦   ¦   OrderList.tsx
+¦   ¦   ¦   OrderScreen.tsx
+¦   ¦   ¦   OrderStyles.ts
+¦   ¦   ¦   
+¦   ¦   +---OrderDetails
+¦   ¦       ¦   OrderActions.tsx
+¦   ¦       ¦   OrderDetails.ts
+¦   ¦       ¦   OrderDetailsScreen.tsx
+¦   ¦       ¦   OrderHeader.tsx
+¦   ¦       ¦   OrderTimeline.tsx
+¦   ¦       ¦   ProductSummaryCard.tsx
+¦   ¦       ¦   
+¦   ¦       +---OrderActions
+¦   ¦           ¦   OrderCancelScreen.tsx
+¦   ¦           ¦   OrderRateScreen.tsx
+¦   ¦           ¦   
+¦   ¦           +---OrderReturn
+¦   ¦                   OrderReturnOptionScreen.tsx
+¦   ¦                   OrderReturnScreen.tsx
+¦   ¦                   
+¦   +---Payments
+¦   ¦       WalletScreen.tsx
+¦   ¦       
+¦   +---ProductDetails
+¦   ¦   ¦   ProductDetailsScreen.tsx
+¦   ¦   ¦   
+¦   ¦   +---components
+¦   ¦       ¦   AccordionSection.tsx
+¦   ¦       ¦   ButtonSection.tsx
+¦   ¦       ¦   DeliveryAddressModal.tsx
+¦   ¦       ¦   DeliverySection.tsx
+¦   ¦       ¦   OriginSection.tsx
+¦   ¦       ¦   PriceInfoSection.tsx
+¦   ¦       ¦   ProductImageCarousel.tsx
+¦   ¦       ¦   QuantitySelector.tsx
+¦   ¦       ¦   ReturnPolicyModal.tsx
+¦   ¦       ¦   ReviewsSection.tsx
+¦   ¦       ¦   TitleSection.tsx
+¦   ¦       ¦   
+¦   ¦       +---RatingsSection
+¦   ¦               RatingsSection.tsx
+¦   ¦               ReviewBars.tsx
+¦   ¦               
+¦   +---ProductList
+¦   ¦   ¦   ProductListScreen.tsx
+¦   ¦   ¦   ProductListStyles.ts
+¦   ¦   ¦   
+¦   ¦   +---ProductListSections
+¦   ¦           FilterDrawer.tsx
+¦   ¦           ProductListItem.tsx
+¦   ¦           
+¦   +---Profile
+¦   ¦   ¦   ProfileMainScreen.tsx
+¦   ¦   ¦   ProfileStyles.ts
+¦   ¦   ¦   
+¦   ¦   +---ProfileScreens
+¦   ¦           AddAddressScreen.tsx
+¦   ¦           AddCardScreen.tsx
+¦   ¦           EditProfileScreen.tsx
+¦   ¦           ManageAddressScreen.tsx
+¦   ¦           ManageAddScreen.tsx
+¦   ¦           ManagePaymentScreen.tsx
+¦   ¦           PersonalDetailsScreen.tsx
+¦   ¦           
+¦   +---SignIn-SignUp
+¦   ¦   ¦   SignInScreen.tsx
+¦   ¦   ¦   SignUpScreen.tsx
+¦   ¦   ¦   
+¦   ¦   +---components
+¦   ¦           AuthButton.tsx
+¦   ¦           AuthInput.tsx
+¦   ¦           SocialSignInButtons.tsx
+¦   ¦           
+¦   +---TopNavigationBar
+¦       ¦   NativeStackNavbar.tsx
+¦       ¦   NativeStackNavbarStyle.ts
+¦       ¦   StackNavbar.tsx
+¦       ¦   TabNavbar.tsx
+¦       ¦   
+¦       +---components
+¦               BackButton.tsx
+¦               ProfileIcon.tsx
+¦               
++---context
+¦       AddressContext.tsx
+¦       OrderContext.tsx
+¦       ProductContext.tsx
+¦       
++---hooks
+¦       temp.txt
+¦       useGeoapify.ts
+¦       
++---icons
+¦       temp.txt
+¦       
++---redux
+¦   ¦   store.tsx
+¦   ¦   types.tsx
+¦   ¦   
+¦   +---slices
+¦           authSlice.tsx
+¦           profileSlice.tsx
+¦           
++---routing
+¦       AppNavigator.tsx
+¦       ConsultingTabNavigator.tsx
+¦       DrawerNavigator.tsx
+¦       HomeStack.tsx
+¦       OrderStack.tsx
+¦       ProfileStack.tsx
+¦       TabNavigator.tsx
+¦       
++---screens
+¦       CartScreen.tsx
+¦       ChattingAppScreen.tsx
+¦       DictionaryScreen.tsx
+¦       PaymentScreen.tsx
+¦       VideoCallScreen.tsx
+¦       
++---services
+¦       authService.tsx
+¦       
++---static
+¦   +---json
+¦           categories.json
+¦           homeScreenText.json
+¦           orders.json
+¦           productData.json
+¦           suggestions.json
+¦           users.json
+¦           
++---styles
+¦       Colors.ts
+¦       GlobalStyles.ts
+¦       RadioButtonStyles.ts
+¦       
++---types
+¦       category.ts
+¦       image.ts
+¦       navigation.ts
+¦       order.ts
+¦       product.ts
+¦       review.ts
+¦       suggestion.ts
+¦       user.ts
+¦       
++---utils
+        temp.txt
+        

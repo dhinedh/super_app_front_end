@@ -1,0 +1,304 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Ashwagandha Root Capsules",
+      "categories": [
+        {
+          "id": 1,
+          "name": "Cognitive Support"
+        }
+      ],
+      "originalPrice": 27.77,
+      "offerPrice": 24.99,
+      "discountPercentage": 10,
+      "onSale": true,
+      "currency": "C",
+      "ratingAverage": 4.6,
+      "ratingCount": 2,
+      "ratingsBreakdown": {
+        "5": 1,
+        "4": 0,
+        "3": 1,
+        "2": 0,
+        "1": 0
+      },
+      "inStock": true,
+      "quantity": 2,
+      "images": [
+        {
+          "id": 1,
+          "url": "https://example.com/images/ashwagandha1.jpg"
+        },
+        {
+          "id": 2,
+          "url": "https://example.com/images/ashwagandha2.jpg"
+        },
+        {
+          "id": 3,
+          "url": "https://example.com/images/ashwagandha3.jpg"
+        }
+      ],
+      "description": "Ashwagandha capsules support stress reduction, focus, and mental clarity.",
+      "uses": ["Stress relief", "Mental clarity", "Energy balance"],
+      "directions": [
+        "Take 2 capsules daily with water",
+        "Best taken with food"
+      ],
+      "safetyInfo": [
+        "Consult your doctor if pregnant or nursing.",
+        "Keep out of reach of children."
+      ],
+      "manufacturerAddress": "India",
+      "reviews": [
+        {
+          "id": 1,
+          "rating": 3,
+          "name": "Emily R.",
+          "text": "These helped me manage my stress naturally. Highly recommended!",
+          "date": "2025-04-15",
+          "profilePicture": "https://example.com/images/users/emily.jpg"
+        },
+        {
+          "id": 2,
+          "rating": 5,
+          "name": "Jordan K.",
+          "text": "I noticed improved focus within a week.",
+          "date": "2025-05-01",
+          "profilePicture": "https://example.com/images/users/jordan.jpg"
+        }
+      ],
+      "deliveryDate": "2025-07-01"
+    },
+    {
+      "id": 2,
+      "name": "Turmeric Curcumin with Black Pepper",
+      "categories": [
+        {
+          "id": 2,
+          "name": "Joint Support"
+        }
+      ],
+      "originalPrice": 23.52,
+      "offerPrice": 19.99,
+      "discountPercentage": 15,
+      "onSale": true,
+      "currency": "C",
+      "ratingAverage": 4.8,
+      "ratingCount": 4,
+      "ratingsBreakdown": {
+        "5": 3,
+        "4": 1,
+        "3": 0,
+        "2": 0,
+        "1": 0
+      },
+      "inStock": true,
+      "quantity": 5,
+      "images": [
+        {"id": 4, "url": "https://example.com/images/turmeric1.jpg"},
+        {"id": 5, "url": "https://example.com/images/turmeric2.jpg"}
+      ],
+      "description": "High-potency turmeric with black pepper extract to support joint health and inflammation reduction.",
+      "uses": [
+        "Joint comfort",
+        "Inflammation support",
+        "Antioxidant protection"
+      ],
+      "directions": [
+        "Take 1 capsule twice daily",
+        "Consume with food for better absorption"
+      ],
+      "safetyInfo": [
+        "Not suitable for people on blood thinners.",
+        "Consult a doctor before use."
+      ],
+      "manufacturerAddress": "India",
+      "reviews": [
+        {
+          "id": 1,
+          "rating": 5,
+          "name": "Lisa M.",
+          "text": "Great for my knees. I feel less stiffness in the morning.",
+          "date": "2025-04-21",
+          "profilePicture": "https://example.com/images/users/lisa.jpg"
+        },
+        {
+          "id": 2,
+          "rating": 4,
+          "name": "Greg T.",
+          "text": "Works well but took a few weeks to notice the difference.",
+          "date": "2025-05-10",
+          "profilePicture": "https://example.com/images/users/greg.jpg"
+        }
+      ],
+      "deliveryDate": "2025-07-01"
+    },
+    {
+      "id": 3,
+      "name": "Elderberry Immune Gummies",
+      "categories": [
+        {
+          "id": 3,
+          "name": "Immune Support"
+        }
+      ],
+      "originalPrice": 17.49,
+      "offerPrice": 17.49,
+      "discountPercentage": 0,
+      "onSale": false,
+      "currency": "C",
+      "ratingAverage": 4.5,
+      "ratingCount": 6,
+      "ratingsBreakdown": {
+        "5": 4,
+        "4": 1,
+        "3": 1,
+        "2": 0,
+        "1": 0
+      },
+      "inStock": true,
+      "quantity": 12,
+      "images": [
+        {"id": 6, "url": "https://example.com/images/elderberry1.jpg"},
+        {"id": 7, "url": "https://example.com/images/elderberry2.jpg"}
+      ],
+      "description": "Delicious elderberry gummies packed with vitamin C and zinc to support a healthy immune system.",
+      "uses": ["Daily immune boost", "Cold season protection"],
+      "directions": [
+        "Chew 2 gummies per day",
+        "Do not exceed recommended dosage"
+      ],
+      "safetyInfo": [
+        "Store in a cool, dry place.",
+        "Consult pediatrician for children under 4."
+      ],
+      "manufacturerAddress": "USA",
+      "reviews": [
+        {
+          "id": 1,
+          "rating": 5,
+          "name": "Hannah W.",
+          "text": "These taste great and helped me avoid getting sick this winter.",
+          "date": "2025-03-30",
+          "profilePicture": "https://example.com/images/users/hannah.jpg"
+        },
+        {
+          "id": 2,
+          "rating": 3,
+          "name": "Tom C.",
+          "text": "Okay product, but a bit too sweet for my taste.",
+          "date": "2025-04-25",
+          "profilePicture": "https://example.com/images/users/tom.jpg"
+        }
+      ],
+      "deliveryDate": "2025-07-01"
+    },
+    {
+      "id": 4,
+      "name": "Magnesium Glycinate Capsules",
+      "categories": [
+        {
+          "id": 4,
+          "name": "Sleep & Recovery"
+        }
+      ],
+      "originalPrice": 23.1,
+      "offerPrice": 21.95,
+      "discountPercentage": 5,
+      "onSale": true,
+      "currency": "C",
+      "ratingAverage": 4.9,
+      "ratingCount": 3,
+      "ratingsBreakdown": {
+        "5": 3,
+        "4": 0,
+        "3": 0,
+        "2": 0,
+        "1": 0
+      },
+      "inStock": true,
+      "quantity": 8,
+      "images": [{"id": 8, "url": "https://example.com/images/magnesium1.jpg"}],
+      "description": "Gentle, high-absorption magnesium glycinate formula for relaxation, muscle recovery, and better sleep.",
+      "uses": ["Muscle recovery", "Improved sleep", "Stress reduction"],
+      "directions": [
+        "Take 2 capsules 30 minutes before bedtime",
+        "May also be taken post-workout"
+      ],
+      "safetyInfo": [
+        "Avoid using with other sedatives unless directed.",
+        "Keep lid tightly closed."
+      ],
+      "manufacturerAddress": "Canada",
+      "reviews": [
+        {
+          "id": 1,
+          "rating": 5,
+          "name": "Sasha L.",
+          "text": "Sleep improved almost immediately. No grogginess!",
+          "date": "2025-05-15",
+          "profilePicture": "https://example.com/images/users/sasha.jpg"
+        }
+      ],
+      "deliveryDate": "2025-07-01"
+    },
+    {
+      "id": 5,
+      "name": "L-Theanine Stress Support",
+      "categories": [
+        {
+          "id": 1,
+          "name": "Cognitive Support"
+        }
+      ],
+      "originalPrice": 14.99,
+      "discountPercentage": 0,
+      "offerPrice": 14.99,
+      "onSale": false,
+      "currency": "C",
+      "ratingAverage": 4.2,
+      "ratingCount": 5,
+      "ratingsBreakdown": {
+        "5": 2,
+        "4": 2,
+        "3": 1,
+        "2": 0,
+        "1": 0
+      },
+      "inStock": true,
+      "quantity": 10,
+      "images": [{"id": 9, "url": "https://example.com/images/theanine1.jpg"}],
+      "description": "Natural L-Theanine to promote calm, clarity, and mental performance without drowsiness.",
+      "uses": ["Focus", "Anxiety relief", "Mental clarity"],
+      "directions": [
+        "Take 1 capsule up to twice daily as needed",
+        "Can be taken with or without food"
+      ],
+      "safetyInfo": [
+        "Not recommended during pregnancy.",
+        "Consult a healthcare provider for long-term use."
+      ],
+      "manufacturerAddress": "Japan",
+      "reviews": [
+        {
+          "id": 1,
+          "rating": 4,
+          "name": "Mira J.",
+          "text": "Subtle but effective, especially before presentations.",
+          "date": "2025-04-12",
+          "profilePicture": "https://example.com/images/users/mira.jpg"
+        },
+        {
+          "id": 2,
+          "rating": 5,
+          "name": "James F.",
+          "text": "Love the focus boost without caffeine jitters.",
+          "date": "2025-05-05",
+          "profilePicture": "https://example.com/images/users/james.jpg"
+        }
+      ],
+      "deliveryDate": "2025-07-01"
+    }
+  ]
+}

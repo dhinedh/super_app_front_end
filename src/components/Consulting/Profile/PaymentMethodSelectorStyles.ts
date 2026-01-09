@@ -1,0 +1,42 @@
+import { StyleSheet } from 'react-native';
+
+export const styles = StyleSheet.create({
+  container: { marginBottom: 20 },
+  option: { flexDirection: 'row', alignItems: 'center', marginBottom: 20 },
+  radioOuter: {
+    width: 22,
+    height: 22,
+    borderRadius: 11,
+    borderWidth: 2,
+    borderColor: '#333',
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginRight: 12,
+  },
+  radioInner: { width: 12, height: 12, borderRadius: 6, backgroundColor: '#2d5f4d' },
+  optionText: { fontSize: 16, color: '#333', marginRight: 15 },
+  logos: { flexDirection: 'row', alignItems: 'center', gap: 10 },
+  visaLogo: { fontSize: 16, fontWeight: '700', color: '#1434cb', fontStyle: 'italic' },
+  mastercardContainer: { flexDirection: 'row', alignItems: 'center' },
+  circle: { width: 18, height: 18, borderRadius: 9 },
+  interacLogo: {
+    fontSize: 14,
+    fontWeight: '600',
+    color: '#000',
+    backgroundColor: '#fcdb00',
+    paddingHorizontal: 8,
+    paddingVertical: 2,
+  },
+  payButton: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    paddingVertical: 14,
+    borderRadius: 25,
+    borderWidth: 1,
+    borderColor: '#d0d0d0',
+    marginBottom: 12,
+    gap: 8,
+  },
+  payButtonText: { fontSize: 16, color: '#333', fontWeight: '500' },
+});

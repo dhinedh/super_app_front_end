@@ -1,0 +1,42 @@
+{
+  "orders": [
+    {
+      "id": 1,
+      "productId": 1,
+      "status": "Delivered",
+      "quantity": 2,
+      "orderedAt": "2024-08-10",
+      "deliveredAt": "2024-08-12"
+    },
+    {
+      "id": 2,
+      "productId": 2,
+      "status": "In-Progress",
+      "quantity": 1,
+      "orderedAt": "2024-08-15"
+    },
+    {
+      "id": 3,
+      "productId": 3,
+      "status": "Cancelled",
+      "quantity": 3,
+      "orderedAt": "2024-08-05",
+      "cancelledAt": "2024-08-06"
+    },
+    {
+      "id": 4,
+      "productId": 4,
+      "status": "In-Progress",
+      "quantity": 1,
+      "orderedAt": "2024-08-18"
+    },
+    {
+      "id": 5,
+      "productId": 5,
+      "status": "Delivered",
+      "quantity": 5,
+      "orderedAt": "2024-08-01",
+      "deliveredAt": "2024-08-04"
+    }
+  ]
+}

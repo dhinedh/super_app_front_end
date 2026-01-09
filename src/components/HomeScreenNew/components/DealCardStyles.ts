@@ -1,0 +1,81 @@
+
+import {StyleSheet} from 'react-native';
+
+export const styles = StyleSheet.create({
+  card: {
+    width: 140,
+    backgroundColor: '#FFFFFF',
+    borderRadius: 12,
+    padding: 8,
+    position: 'relative',
+    borderWidth: 1,
+    borderColor: '#F0F0F0',
+  },
+  badge: {
+    position: 'absolute',
+    top: 8,
+    left: 8,
+    width: 24,
+    height: 24,
+    borderRadius: 12,
+    justifyContent: 'center',
+    alignItems: 'center',
+    zIndex: 1,
+  },
+  badgeIcon: {
+    color: '#FFFFFF',
+    fontSize: 12,
+    fontWeight: '700',
+  },
+  favoriteButton: {
+    position: 'absolute',
+    top: 8,
+    right: 8,
+    width: 28,
+    height: 28,
+    borderRadius: 14,
+    backgroundColor: '#FFFFFF',
+    justifyContent: 'center',
+    alignItems: 'center',
+    shadowColor: '#000',
+    shadowOffset: {width: 0, height: 2},
+    shadowOpacity: 0.1,
+    shadowRadius: 4,
+    elevation: 2,
+    zIndex: 1,
+  },
+  heartIcon: {
+    fontSize: 16,
+  },
+  productImage: {
+    width: '100%',
+    height: 100,
+    marginVertical: 8,
+    borderRadius: 8,
+  },
+  addToCartButton: {
+    position: 'absolute',
+    bottom: 60,
+    right: 8,
+    width: 32,
+    height: 32,
+    borderRadius: 16,
+    backgroundColor: '#1B4332',
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  cartIcon: {
+    fontSize: 16,
+  },
+  productName: {
+    fontSize: 12,
+    color: '#333333',
+    fontWeight: '500',
+    marginBottom: 4,
+  },
+  price: {
+    fontSize: 16,
+    fontWeight: '700',
+    color: '#333333',
+  },
+});

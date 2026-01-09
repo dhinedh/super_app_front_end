@@ -1,0 +1,52 @@
+{
+  "ecommerce": {
+    "id": 1,
+    "text": "Order Herbs",
+    "icon": "pills",
+    "iconType": "fontawesome6",
+    "backgroundColor": "#E6F0FA",
+    "navigateTo": "HomeTab"
+  },
+  "consulting": {
+    "id": 2,
+    "text": "Consult with Healers",
+    "icon": "chat",
+    "iconType": "fontawesome6",
+    "backgroundColor": "#E6FAE6",
+    "navigateTo": "Consulting"
+  },
+  "dictionary": {
+    "id": 3,
+    "text": "Herbopedia (Phase 2)",
+    "icon": "book",
+    "iconType": "fontawesome6",
+    "backgroundColor": "#FAE6E6",
+    "navigateTo": "Dictionary"
+  },
+  "iconButtons": [
+    {
+      "id": 1,
+      "text": "Order Herbs",
+      "iconType": "fontawesome6",
+      "icon": "pills",
+      "backgroundColor": "#E6F0FA",
+      "navigateTo": "HomeTab"
+    },
+    {
+      "id": 2,
+      "text": "Consult with Healers",
+      "iconType": "entypo",
+      "icon": "chat",
+      "backgroundColor": "#E6FAE6",
+      "navigateTo": "Consulting"
+    },
+    {
+      "id": 3,
+      "text": "Herbopedia (Phase 2)",
+      "iconType": "fontawesome6",
+      "icon": "book-bookmark",
+      "backgroundColor": "#FAE6E6",
+      "navigateTo": null
+    }
+  ]
+}

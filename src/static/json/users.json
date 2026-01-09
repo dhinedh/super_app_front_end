@@ -1,0 +1,34 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Zack Overend",
+      "email": "zack.overend@example.com",
+      "avatar": "https://i.pravatar.cc/150?img=1"
+    },
+    {
+      "id": "u2",
+      "name": "Lena Silva",
+      "email": "lena.silva@example.com",
+      "avatar": "https://i.pravatar.cc/150?img=2"
+    },
+    {
+      "id": "u3",
+      "name": "Marcus Chen",
+      "email": "marcus.chen@example.com",
+      "avatar": "https://i.pravatar.cc/150?img=3"
+    },
+    {
+      "id": "u4",
+      "name": "Priya Patel",
+      "email": "priya.patel@example.com",
+      "avatar": "https://i.pravatar.cc/150?img=4"
+    },
+    {
+      "id": "u5",
+      "name": "Jonas Müller",
+      "email": "jonas.mueller@example.com",
+      "avatar": "https://i.pravatar.cc/150?img="
+    }
+  ]
+}

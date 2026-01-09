@@ -1,0 +1,28 @@
+{
+  "suggestions": [
+    {
+      "id": 1,
+      "title": "Recommendations for You",
+      "filter": "recommended",
+      "showArrow": true
+    },
+    {
+      "id": 2,
+      "title": "Popular Products (4.0+ Rating)",
+      "filter": "popular",
+      "showArrow": false
+    },
+    {
+      "id": 3,
+      "title": "Most Selling Categories",
+      "filter": "onSale",
+      "showArrow": true
+    },
+    {
+      "id": 4,
+      "title": "Recently Viewed Products",
+      "filter": "viewed",
+      "showArrow": true
+    }
+  ]
+}
